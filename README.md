@@ -1,3 +1,4 @@
+<img width="1917" height="921" alt="ESP UI" src="https://github.com/user-attachments/assets/4f76223d-a310-4805-acee-568e7e01a250" />
 # ESP Simple UI Builder
 
 **Конструктор веб-интерфейсов для ESP32 и ESP8266, который живёт в одном HTML-файле.**
